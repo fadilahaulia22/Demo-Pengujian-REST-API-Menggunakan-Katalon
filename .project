@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>C%%Users%Fadilah Aulia%git%Demo-Pengujian-REST-API-Menggunakan-Katalon%Demo-Pengujian-REST-API-Menggunakan-Katalon.prj</name>
+	<comment></comment>
+	<projects>
+	</projects>
+	<buildSpec>
+		<buildCommand>
+			<name>org.eclipse.jdt.core.javabuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+	</buildSpec>
+	<natures>
+		<nature>org.eclipse.jdt.groovy.core.groovyNature</nature>
+		<nature>org.eclipse.jdt.core.javanature</nature>
+	</natures>
+	<linkedResources>
+		<link>
+			<name>kat-10922428628171622339.groovy</name>
+			<type>1</type>
+			<location>C:/Users/FADILA~1/AppData/Local/Temp/Katalon/Web Services/kat-10922428628171622339.groovy</location>
+		</link>
+		<link>
+			<name>kat-16146586507375337205.groovy</name>
+			<type>1</type>
+			<location>C:/Users/FADILA~1/AppData/Local/Temp/Katalon/Web Services/kat-16146586507375337205.groovy</location>
+		</link>
+		<link>
+			<name>kat-17720481432576383563.groovy</name>
+			<type>1</type>
+			<location>C:/Users/FADILA~1/AppData/Local/Temp/Katalon/Web Services/kat-17720481432576383563.groovy</location>
+		</link>
+		<link>
+			<name>kat-3197206467622098723.groovy</name>
+			<type>1</type>
+			<location>C:/Users/FADILA~1/AppData/Local/Temp/Katalon/Web Services/kat-3197206467622098723.groovy</location>
+		</link>
+		<link>
+			<name>kat-4673059052601375185.groovy</name>
+			<type>1</type>
+			<location>C:/Users/FADILA~1/AppData/Local/Temp/Katalon/Web Services/kat-4673059052601375185.groovy</location>
+		</link>
+	</linkedResources>
+	<filteredResources>
+		<filter>
+			<id>1765421861094</id>
+			<name></name>
+			<type>10</type>
+			<matcher>
+				<id>org.eclipse.core.resources.regexFilterMatcher</id>
+				<arguments>.*\.svn$</arguments>
+			</matcher>
+		</filter>
+		<filter>
+			<id>1765421861102</id>
+			<name></name>
+			<type>6</type>
+			<matcher>
+				<id>org.eclipse.core.resources.regexFilterMatcher</id>
+				<arguments>(.*\.svn-base$)|(.*\.png$)|(.*\.log$)|(.*\.xlsx$)|(.*\.xls$)|(.*\.csv$)|(.*\.txt$)</arguments>
+			</matcher>
+		</filter>
+	</filteredResources>
+</projectDescription>
